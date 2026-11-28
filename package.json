@@ -1,0 +1,20 @@
+{
+  "name": "srpski-tekst",
+  "version": "1.0.0",
+  "description": "Alati za tekst na srpskom: ćirilica ↔ latinica (sa izuzecima kao nadživeti, injekcija), oblik reči uz broj (1 dan, 2 dana, 5 dana), datumi na srpskom, slug za URL. Bez zavisnosti. Serbian text utilities: Cyrillic/Latin transliteration, plural forms, dates, slugs.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./src/index.js", "require": "./dist/index.cjs" } },
+  "files": ["src", "dist", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "build": "node scripts/build-cjs.js", "test": "node --test test/*.test.js", "prepublishOnly": "npm run build && npm test" },
+  "keywords": ["serbian", "srpski", "cyrillic", "ćirilica", "latinica", "transliteration", "plural", "množina", "date", "datum", "slug", "i18n"],
+  "author": "Tasha (https://github.com/tashatoshic18)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/tashatoshic18/srpski-tekst.git" },
+  "bugs": { "url": "https://github.com/tashatoshic18/srpski-tekst/issues" },
+  "homepage": "https://github.com/tashatoshic18/srpski-tekst#readme",
+  "engines": { "node": ">=16" },
+  "sideEffects": false
+}
